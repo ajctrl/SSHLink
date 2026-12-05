@@ -120,7 +120,7 @@ android {
 }
 
 dependencies {
-    implementation("com.github.mwiede:jsch:2.28.8")
+    implementation("com.github.mwiede:jsch:2.28.9")
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")
 
     testImplementation("junit:junit:4.13.2")
