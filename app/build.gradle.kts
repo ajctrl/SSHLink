@@ -124,6 +124,6 @@ dependencies {
     implementation("org.bouncycastle:bcprov-jdk18on:1.87")
 
     testImplementation("junit:junit:4.13.2")
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
     testImplementation("org.robolectric:robolectric:4.18.1")
 }
